@@ -1,0 +1,9 @@
+# cliamp theme - Roll Again
+# Installed by THPM to ~/.config/cliamp/themes/omarchy.toml
+# thpm:cliamp-use-native
+accent = "#e4ab56"     # lamp amber: active item and focus
+bright_fg = "#fff2de"  # bright cream: primary text and time
+fg = "#898071"         # pencil grey: secondary text
+green = "#6fbba8"      # dice teal: playing indicator and spectrum lows
+yellow = "#e4ab56"     # lamp amber: spectrum mids and warnings
+red = "#dd5a41"         # coral red: spectrum peaks and errors
