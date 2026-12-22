@@ -21,7 +21,7 @@ Every loop and opening was animated by our own code from the finished picture; n
 | `01-last-round` | The room goes dark around one lamp, dust floats in its light, one mug still steams. | 20 s loop, 4.5 s opening |
 | `02-one-more-card` | The flash lights the room, embers drift up. | 16 s loop, 3 s opening |
 | `03-hiding-place` | The light opens like a door, the dragon's shadow creeps closer. | 16 s loop, 3 s opening |
-| `04-character-sheet` | The frog and the notes draw themselves. Later the frog peeks at his empty Luck circle, a 20 appears in it, and somebody rubs it out. | 24 s loop, 4 s opening |
+| `04-character-sheet` | The old desk lamp catches, dips once, and lights the sheet. Later the frog peeks at his empty Luck circle, a 20 appears in it, and somebody rubs it out. | 24 s loop, 3 s opening |
 | `05-the-plan` | The red arrows are scribbled on, then stay still. | 4 s opening |
 | `06-the-roll` | The dice tumble out of the hand and hang in the air. Far left, a tiny wizard lights his staff to see them. | 16 s loop, 3.25 s opening |
 | `07-croak` | Light slides over the page, the frog blinks. | 12 s loop, 3 s opening |
