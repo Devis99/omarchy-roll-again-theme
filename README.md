@@ -1,5 +1,7 @@
 <h1 align="center">Roll Again</h1>
 
+<p align="center"><a href="https://themes.omarchy.org/themes/roll-again"><img src="https://themes.omarchy.org/badge-logo.svg" alt="Listed on Omarchy Theme Marketplace"></a></p>
+
 <p align="center"><b>One lamp, two mugs, and a frog with too many dice. One chair is always free.</b><br>A dark, cozy Omarchy theme about an ordinary table late at night and the stories that happen on it.</p>
 
 ![Roll Again desktop: a title card, btop, cliamp and Neovim around a lamp-lit game table](preview.png)
